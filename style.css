@@ -1,0 +1,592 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Poppins', sans-serif;
+}
+html body{
+  scroll-behavior: smooth;
+}
+ .hero{
+     display: flex;
+    flex-direction: column;
+    height:100vh ;
+    width: 100%;
+    background-image: url(/hero-bg.jfif);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+    position: relative;
+    isolation: isolate;
+   
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:linear-gradient( rgba(0, 0, 0, 1),rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 1)) ;
+    z-index: -1;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.logo img{
+    margin:30px 60px;
+}
+.navbar .links button{
+    padding: 13px 18px;
+    border: none;
+    color: white;
+    background-color: red;
+    font-size: 16px;
+    border-radius: 7px;
+ cursor: pointer;
+}
+.links{
+    display: flex;
+    gap:13px;
+      margin:30px 60px;
+}
+.language select{
+    color: white;
+    padding: 13px 18px;
+    border: 1px solid white;
+    background-color: #000;
+    border-radius: 7px;
+    font-size: 16px;
+
+}
+.hero-content{
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;   
+    margin-top: 110px;
+    color: white;
+}
+.heading{
+    font-size: 21px;
+}
+.subtitles, .description{
+    font-size: 19px;
+
+}
+.description{
+            margin-top:15px;
+}
+.email-form{
+    display: flex;
+    gap: 7px;
+}
+.email-form input{
+    padding:14px 70px 14px 14px;
+    border: 1px solid rgb(221, 218, 218);
+    background-color: rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 4px;
+    outline: none;
+    font-size: 15px;
+}
+.email-form button{
+    padding: 14px 18px;
+    border: none;
+    color: white;
+    background-color: red;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor:pointer;
+}
+
+.enjoy-tv, .download-shows, .watch-everywhere, .kids-profiles, .faq{
+    background-color: #000;
+    border-top: 4px solid  rgb(41, 40, 43);
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+.enjoy-tv .img{
+    /* background-color: aqua; */
+    height: 400px;
+    width: 500px;
+   background-image: url(/feature-1.png);
+   background-size: cover;
+   background-position: center;
+}
+.text{
+    color: white;
+    /* background-color: aqua; */
+    width: 450px;
+    margin-top: 110px;
+}
+.text h1{
+font-size: 42px;
+}
+.text p{
+    font-size:20px;
+    margin-top: 20px;
+    line-height: 23px;
+    word-spacing: 3px;
+}
+
+.download-shows .img{
+    /* background-color: aqua; */
+    height: 400px;
+    width: 400px;
+   background-image: url(/WhatsApp\ Image\ 2026.png);
+   background-size:cover;
+   background-position: center;
+}
+.watch-everywhere .img{
+     height: 400px;
+    width: 500px;
+   background-image: url(/WhatsApp_Image_2026-11-29_at_5.08.16_AM_1.png);
+   background-size:cover;
+   background-position: center;
+}
+.kids-profiles .img{
+     height: 300px;
+    width: 300px;
+   background-image: url(/kids_profiles_transparent.png);
+   background-size:cover;
+   background-position: center;
+}
+.faq{
+    color: white;
+    flex-direction: column;
+align-items: center;
+gap: 30px;
+}
+.faq .questions {
+      /* background-color: aqua; */
+      width: 600px;
+      display: flex;
+      flex-direction: column;
+    gap: 12px;
+}
+.faq .questions div{
+       padding: 14px 30px;
+      background-color: rgb(41, 40, 43);
+     color: white;
+      display: flex;
+      justify-content: space-between;
+}
+.faq .questions div i{
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.faq div p{
+   font-size: 18px;
+}
+.faq p{
+   font-size: 18px;
+
+}
+.faq .questions .answer{
+    display: none;
+}
+.faq .answer p{
+    font-size: 17px;
+    word-spacing: 5px;
+    color: rgb(208, 205, 205);
+    line-height: 23px;
+}
+
+.icon{
+    transform:rotate(45deg) ;
+}
+footer{
+    background-color: black;
+    color: rgb(199, 193, 193);
+    padding: 30px;
+}
+footer p{
+    margin: 12px 100px;
+    font-size: 18px;
+}
+.footer-content{
+    display: grid;
+     grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    margin:50px auto auto 100px;
+}
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer a{
+    color: rgb(199, 195, 195);
+    word-spacing: 3px;
+}
+
+
+/* LARGE DESKTOP */
+@media (min-width: 1200px) {
+    .hero {
+        min-height: 700px;
+    }
+
+    .logo img {
+        width: 200px;
+    }
+
+    .hero-content {
+        max-width: 1100px;
+        margin: 170px auto 0;
+    }
+
+    .hero-content .heading {
+        font-size: 20px;
+    }
+
+    .hero-content .subtitles {
+        font-size: 48px;
+    }
+
+    .hero-content .description {
+        font-size: 20px;
+    }
+
+    .enjoy-tv,
+    .download-shows,
+    .watch-everywhere,
+    .kids-profiles {
+        padding: 60px 10%;
+        gap: 50px;
+    }
+
+    .text h1 {
+        font-size: 42px;
+    }
+
+    .text p {
+        font-size: 20px;
+    }
+
+    .faq .questions {
+        max-width: 1000px;
+    }
+
+    .footer-content {
+        max-width: 1100px;
+        margin: 40px auto;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 901px) and (max-width: 1199px) {
+    .hero-content {
+        margin-top: 150px;
+    }
+
+    .enjoy-tv,
+    .download-shows,
+    .watch-everywhere,
+    .kids-profiles {
+        padding: 45px 6%;
+        gap: 30px;
+    }
+
+    .text h1 {
+        font-size: 36px;
+    }
+
+    .text p {
+        font-size: 18px;
+    }
+
+    .faq .questions {
+        width: 80%;
+    }
+
+    .footer-content {
+        margin: 40px 60px;
+    }
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .logo img {
+        width: 150px;
+        height: auto;
+        margin: 25px 30px;
+    }
+
+    .links {
+        margin: 25px 30px;
+    }
+
+    .hero-content {
+        padding: 0 25px;
+        text-align: center;
+    }
+
+    .heading {
+        font-size: 17px;
+    }
+
+    .hero-content .description {
+        text-align: center;
+    }
+
+    .enjoy-tv,
+    .download-shows,
+    .watch-everywhere,
+    .kids-profiles {
+        align-items: center;
+        gap: 20px;
+        padding: 35px 25px;
+    }
+
+    .text {
+        width: 50%;
+        margin-top: 40px;
+    }
+
+    .text h1 {
+        font-size: 32px;
+    }
+
+    .text p {
+        font-size: 17px;
+    }
+
+    .enjoy-tv .img,
+    .watch-everywhere .img,
+    .download-shows .img {
+        width: 45%;
+        height: 320px;
+    }
+
+    .kids-profiles .img {
+        width: 40%;
+        height: 270px;
+    }
+
+    .faq .questions {
+        width: 85%;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        margin: 40px 30px;
+    }
+
+    footer p {
+        margin: 12px 30px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .hero {
+        min-height: 650px;
+        height: auto;
+    }
+
+    .navbar {
+        align-items: center;
+    }
+
+    .logo img {
+        width: 100px;
+        height: auto;
+        margin: 20px 12px;
+    }
+
+    .links {
+        gap: 8px;
+        margin: 20px 12px;
+    }
+
+    .language select {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .navbar .links button {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .hero-content {
+        margin-top: 110px;
+        padding: 0 18px;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .heading {
+        font-size: 14px;
+    }
+
+    .subtitles,
+    .description {
+        font-size: 16px;
+    }
+
+    .description {
+        margin-top: 5px;
+    }
+
+    .email-form {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .email-form input {
+        width: 100%;
+        max-width: 400px;
+        padding: 14px;
+    }
+
+    .email-form button {
+        padding: 13px 20px;
+    }
+
+    .enjoy-tv,
+    .download-shows,
+    .watch-everywhere,
+    .kids-profiles {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 35px 20px;
+        gap: 15px;
+    }
+
+    .text {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .text h1 {
+        font-size: 29px;
+    }
+
+    .text p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .enjoy-tv .img,
+    .watch-everywhere .img,
+    .download-shows .img {
+        width: 100%;
+        max-width: 400px;
+        height: 280px;
+    }
+
+    .kids-profiles .img {
+        width: 100%;
+        max-width: 300px;
+        height: 250px;
+    }
+
+    .faq {
+        padding: 35px 15px;
+        text-align: center;
+        gap: 22px;
+    }
+
+    .faq h1 {
+        font-size: 26px;
+    }
+
+    .faq .questions {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .faq .questions div {
+        padding: 17px 15px;
+        gap: 12px;
+        text-align: left;
+    }
+
+    .faq .questions div p {
+        font-size: 15px;
+    }
+
+    .faq .questions div i {
+        font-size: 15px;
+        flex-shrink: 0;
+    }
+
+    .faq p {
+        font-size: 15px;
+    }
+
+    .faq .answer p {
+        font-size: 14px;
+        line-height: 22px;
+        word-spacing: normal;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+
+    footer p {
+        margin: 12px 5px;
+        font-size: 15px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+        margin: 35px 5px;
+    }
+
+    .footer-column {
+        gap: 15px;
+    }
+
+    footer a {
+        font-size: 13px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+    .logo img {
+        width: 85px;
+        margin: 20px 8px;
+    }
+
+    .links {
+        gap: 5px;
+        margin: 20px 8px;
+    }
+
+    .language select {
+        padding: 7px 5px;
+        font-size: 11px;
+    }
+
+    .navbar .links button {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .heading {
+        font-size: 12px;
+    }
+
+    .text h1 {
+        font-size: 25px;
+    }
+
+    .faq h1 {
+        font-size: 23px;
+    }
+
+    .footer-content {
+        gap: 20px 10px;
+    }
+}

@@ -26,10 +26,11 @@ A frontend Netflix-inspired website built using **HTML, CSS, and JavaScript**. T
 Netflix-Clone/
 │
 ├── images/
+│
+├── README.md
 ├── index.html
-├── style.css
 ├── script.js
-└── README.md
+└── style.css
 ```
 
 ## 💻 How to Run Locally

@@ -25,11 +25,10 @@ A frontend Netflix-inspired website built using **HTML, CSS, and JavaScript**. T
 ```text
 Netflix-Clone/
 │
+├── images/
 ├── index.html
 ├── style.css
 ├── script.js
-├── images/
-│
 └── README.md
 ```
 
@@ -38,7 +37,7 @@ Netflix-Clone/
 1. Clone this repository:
 
    ```bash
- git clone https://github.com/bushrahnaz77-glitch/Netflix-Clone.git
+   git clone https://github.com/bushrahnaz77-glitch/Netflix-Clone.git
    ```
 
 2. Open the project folder in VS Code.

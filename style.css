@@ -12,7 +12,7 @@ html body{
     flex-direction: column;
     height:100vh ;
     width: 100%;
-    background-image: url(/hero-background.jpg);
+    background-image: url(/images/hero-background.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -109,7 +109,7 @@ html body{
 .enjoy-tv .img{
     height: 400px;
     width: 500px;
-   background-image: url(/tv-feature.png);
+   background-image: url(/images/tv-feature.png);
    background-size: cover;
    background-position: center;
 }
@@ -131,21 +131,21 @@ font-size: 42px;
 .download-shows .img{
     height: 400px;
     width: 400px;
-   background-image: url(/mobile-download.png);
+   background-image: url(/images/mobile-download.png);
    background-size:cover;
    background-position: center;
 }
 .watch-everywhere .img{
      height: 400px;
     width: 500px;
-   background-image: url(/watch.png);
+   background-image: url(/images/watch.png);
    background-size:cover;
    background-position: center;
 }
 .kids-profiles .img{
      height: 300px;
     width: 300px;
-   background-image: url(/kids-profiles.png);
+   background-image: url(/images/kids-profiles.png);
    background-size:cover;
    background-position: center;
 }

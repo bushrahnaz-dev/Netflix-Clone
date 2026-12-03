@@ -38,7 +38,7 @@ Netflix-Clone/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/bushrahnaz77-glitch/Netflix-Clone.git
+   git clone https://github.com/bushrahnaz-dev/Netflix-Clone.git
    ```
 
 2. Open the project folder in VS Code.

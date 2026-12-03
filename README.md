@@ -57,4 +57,4 @@ This is an educational frontend project inspired by Netflix. It is not affiliate
 
 **Bushrah Naz**
 
-GitHub: [@bushrahnaz77-glitch](https://github.com/bushrahnaz77-glitch)
+GitHub: [@bushrahnaz-dev](https://github.com/bushrahnaz-dev)

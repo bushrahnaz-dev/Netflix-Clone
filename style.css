@@ -12,7 +12,7 @@ html body{
     flex-direction: column;
     height:100vh ;
     width: 100%;
-    background-image: url(/hero-bg.jfif);
+    background-image: url(/hero-background.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -59,7 +59,6 @@ html body{
 
 }
 .hero-content{
-    /* background-color: blue; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -108,16 +107,14 @@ html body{
     padding: 40px;
 }
 .enjoy-tv .img{
-    /* background-color: aqua; */
     height: 400px;
     width: 500px;
-   background-image: url(/feature-1.png);
+   background-image: url(/tv-feature.png);
    background-size: cover;
    background-position: center;
 }
 .text{
     color: white;
-    /* background-color: aqua; */
     width: 450px;
     margin-top: 110px;
 }
@@ -132,24 +129,23 @@ font-size: 42px;
 }
 
 .download-shows .img{
-    /* background-color: aqua; */
     height: 400px;
     width: 400px;
-   background-image: url(/WhatsApp\ Image\ 2026.png);
+   background-image: url(/mobile-download.png);
    background-size:cover;
    background-position: center;
 }
 .watch-everywhere .img{
      height: 400px;
     width: 500px;
-   background-image: url(/WhatsApp_Image_2026-11-29_at_5.08.16_AM_1.png);
+   background-image: url(/watch.png);
    background-size:cover;
    background-position: center;
 }
 .kids-profiles .img{
      height: 300px;
     width: 300px;
-   background-image: url(/kids_profiles_transparent.png);
+   background-image: url(/kids-profiles.png);
    background-size:cover;
    background-position: center;
 }
@@ -160,7 +156,6 @@ align-items: center;
 gap: 30px;
 }
 .faq .questions {
-      /* background-color: aqua; */
       width: 600px;
       display: flex;
       flex-direction: column;
